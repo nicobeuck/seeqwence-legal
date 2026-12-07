@@ -38,7 +38,7 @@ export default {
       title: '法的情報',
       intro: '',
       sections: [
-        ['発行者', ['SEEQWENCE は {name} が発行しています。発行責任者：{name}。連絡先：{email}。']],
+        ['発行者', ['SEEQWENCE は個人（自然人）である {name} が発行しており、商業登記はしていません。発行責任者：{name}。連絡先：{email}。']],
         ['ホスティング', ['サーバーと API：Render Services, Inc.（米国カリフォルニア州サンフランシスコ、render.com）。', '情報ページ：GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, 米国（github.com）。', 'データベース：Neon（neon.com）。']],
         ['知的財産', ['SEEQWENCE の名称、アプリ、その文章とデザインは保護されています。無断複製を禁じます。']],
         ['第三者のプロジェクト', ['SEEQWENCE は集約・情報提供サービスです。第三者のリポジトリ、リリース、議論を掲載しており、それらは作者の権利とライセンスに従います。掲載は推奨や安全性の保証を意味しません。ダウンロードや実行の前に、ソース、バージョン、ライセンス、公式の手順をご確認ください。']],

@@ -38,7 +38,7 @@ export default {
       title: 'Aviso legal',
       intro: '',
       sections: [
-        ['Editor', ['SEEQWENCE es editado por {name}. Director de la publicación: {name}. Contacto: {email}.']],
+        ['Editor', ['SEEQWENCE es editado por {name}, particular (persona física) no inscrito en el registro mercantil. Director de la publicación: {name}. Contacto: {email}.']],
         ['Alojamiento', ['Servidor y API: Render Services, Inc., San Francisco, California, Estados Unidos (render.com).', 'Páginas informativas: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Estados Unidos (github.com).', 'Base de datos: Neon (neon.com).']],
         ['Propiedad intelectual', ['El nombre SEEQWENCE, la aplicación, sus textos y su presentación están protegidos. Queda prohibida toda reproducción no autorizada.']],
         ['Proyectos de terceros', ['SEEQWENCE es un servicio de agregación e información. Enumera repositorios, publicaciones y debates de terceros, sujetos a los derechos y licencias de sus autores. Su presencia no supone aprobación ni certificación de su seguridad. Compruebe la fuente, la versión, la licencia y las instrucciones oficiales antes de descargar o ejecutar nada.']],

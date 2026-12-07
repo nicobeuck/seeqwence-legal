@@ -40,7 +40,7 @@ export default {
       title: 'Legal notice',
       intro: '',
       sections: [
-        ['Publisher', ['SEEQWENCE is published by {name}. Publication director: {name}. Contact: {email}.']],
+        ['Publisher', ['SEEQWENCE is published by {name}, a private individual not registered as a company or trader. Publication director: {name}. Contact: {email}.']],
         ['Hosting', [
           'Server and API: Render Services, Inc., San Francisco, California, United States (render.com).',
           'Information pages: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States (github.com).',

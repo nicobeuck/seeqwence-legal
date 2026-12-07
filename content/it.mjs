@@ -38,7 +38,7 @@ export default {
       title: 'Note legali',
       intro: '',
       sections: [
-        ['Editore', ['SEEQWENCE è edito da {name}. Direttore della pubblicazione: {name}. Contatto: {email}.']],
+        ['Editore', ['SEEQWENCE è edito da {name}, privato (persona fisica) non iscritto al registro delle imprese. Direttore della pubblicazione: {name}. Contatto: {email}.']],
         ['Hosting', ['Server e API: Render Services, Inc., San Francisco, California, Stati Uniti (render.com).', 'Pagine informative: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Stati Uniti (github.com).', 'Database: Neon (neon.com).']],
         ['Proprietà intellettuale', ['Il nome SEEQWENCE, l’app, i suoi testi e la sua grafica sono protetti. È vietata qualsiasi riproduzione non autorizzata.']],
         ['Progetti di terzi', ['SEEQWENCE è un servizio di aggregazione e informazione. Elenca repository, pubblicazioni e discussioni di terzi, soggetti ai diritti e alle licenze dei loro autori. La loro presenza non costituisce approvazione né certificazione della loro sicurezza. Verifichi fonte, versione, licenza e istruzioni ufficiali prima di scaricare o eseguire qualsiasi cosa.']],

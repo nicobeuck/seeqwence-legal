@@ -38,7 +38,7 @@ export default {
       title: '法律声明',
       intro: '',
       sections: [
-        ['发布者', ['SEEQWENCE 由 {name} 发布。出版负责人：{name}。联系方式：{email}。']],
+        ['发布者', ['SEEQWENCE 由 {name} 以个人身份发布，未在商业登记处注册。出版负责人：{name}。联系方式：{email}。']],
         ['托管', ['服务器与 API：Render Services, Inc.，美国加利福尼亚州旧金山（render.com）。', '信息页面：GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, 美国（github.com）。', '数据库：Neon（neon.com）。']],
         ['知识产权', ['SEEQWENCE 名称、应用及其文字和设计均受保护。禁止任何未经授权的复制。']],
         ['第三方项目', ['SEEQWENCE 是一项聚合与信息服务，列出第三方的代码仓库、版本和讨论，这些内容仍受其作者的权利和许可约束。列出并不代表认可或安全认证。下载或运行任何内容前，请核实来源、版本、许可和官方说明。']],

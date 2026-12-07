@@ -42,7 +42,7 @@ export default {
       title: 'Mentions légales',
       intro: '',
       sections: [
-        ['Éditeur', ['SEEQWENCE est édité par {name}. Directeur de la publication : {name}. Contact : {email}.']],
+        ['Éditeur', ['SEEQWENCE est édité par {name}, particulier (personne physique), non immatriculé au registre du commerce et des sociétés. Directeur de la publication : {name}. Contact : {email}.']],
         ['Hébergement', [
           'Serveur et API : Render Services, Inc., San Francisco, Californie, États-Unis (render.com).',
           'Pages d’information : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (github.com).',

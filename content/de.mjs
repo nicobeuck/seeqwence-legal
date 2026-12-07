@@ -38,7 +38,7 @@ export default {
       title: 'Impressum',
       intro: '',
       sections: [
-        ['Herausgeber', ['SEEQWENCE wird herausgegeben von {name}. Verantwortlich für den Inhalt: {name}. Kontakt: {email}.']],
+        ['Herausgeber', ['SEEQWENCE wird herausgegeben von {name}, einer Privatperson ohne Eintragung im Handelsregister. Verantwortlich für den Inhalt: {name}. Kontakt: {email}.']],
         ['Hosting', ['Server und API: Render Services, Inc., San Francisco, Kalifornien, USA (render.com).', 'Informationsseiten: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (github.com).', 'Datenbank: Neon (neon.com).']],
         ['Geistiges Eigentum', ['Der Name SEEQWENCE, die App, ihre Texte und ihre Gestaltung sind geschützt. Jede unerlaubte Vervielfältigung ist untersagt.']],
         ['Projekte Dritter', ['SEEQWENCE ist ein Aggregations- und Informationsdienst. Er listet Repositorys, Veröffentlichungen und Diskussionen Dritter, die den Rechten und Lizenzen ihrer Urheber unterliegen. Ihre Aufnahme ist weder eine Empfehlung noch eine Bestätigung ihrer Sicherheit. Prüfen Sie Quelle, Version, Lizenz und offizielle Anleitungen, bevor Sie etwas herunterladen oder ausführen.']],
